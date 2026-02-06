@@ -1,6 +1,7 @@
 [workspace]
 resolver = "2"
 members = [
+    "crates/test-module",
     "crates/core",
     "crates/storage",
     "crates/challenge-sdk",
