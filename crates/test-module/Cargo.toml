@@ -1,0 +1,9 @@
+[package]
+name = "test-module"
+version = "0.1.0"
+edition = "2021"
+description = "Test module for Cortex AI code review"
+
+[dependencies]
+
+[dev-dependencies]
